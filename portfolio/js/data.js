@@ -23,7 +23,7 @@ const PORTFOLIO_DATA = {
       title: "Jordan Banh",
       meta: "Biomedical &amp; Mechanical Engineering · Carleton University",
       stats: [
-        { value: 4, label: "Current co-op work term" },
+        { value: 4, label: "Co-op work terms completed" },
         { value: 2, label: "Engineering disciplines combined" }
       ],
       gallery: [
@@ -31,8 +31,8 @@ const PORTFOLIO_DATA = {
         { src: "images/about-2.png", caption: "Deep Cove, British Columbia", alt: "Hiking at Deep Cove!" }
       ],
       body: `
-        <p>I'm a Biomedical and Mechanical Engineering co-op student at Carleton University,
-        currently on my fourth work term in maintenance and reliability engineering at
+        <p>I'm a Biomedical and Mechanical Engineering co-op student at Carleton University.
+        I recently completed my fourth work term, in maintenance and reliability engineering at
         CertainTeed Insulation Canada, a Saint-Gobain company, in Ottawa.</p>
         <p>I treat my engineering degree as a strategic foundation rather than a fixed identity.
         Most of what's on this bench is plant reliability and mechanical design — but I'm just
