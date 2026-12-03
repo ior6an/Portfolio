@@ -36,7 +36,7 @@
   const resumeModal = document.getElementById("resume-modal");
   const resumeClose = document.getElementById("resume-close");
   const resumeFrame = document.getElementById("resume-frame");
-  const RESUME_PATH = "resume/Resume_Jordan_Banh_Mechanical_Design_Engineering_2026-09.pdf";
+  const RESUME_PATH = "resume/Jordan_Banh_Resume.pdf";
   const themeToggle = document.getElementById("theme-toggle");
 
   const textToggle = document.getElementById("text-toggle");
@@ -448,6 +448,18 @@
     renderStats(node.stats);
     renderGallery(node.gallery);
     panelBody.innerHTML = node.body;
+    // Photo strips embedded inside a sub-project open in the same lightbox
+    // as the main gallery.
+    panelBody.querySelectorAll(".sub-gallery .gallery-thumb").forEach(function (thumb) {
+      function open() {
+        const img = thumb.querySelector("img");
+        openLightbox(thumb.dataset.src, thumb.dataset.caption || "", img ? img.alt : "");
+      }
+      thumb.addEventListener("click", open);
+      thumb.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+    });
     panelTags.innerHTML = "";
     (node.tags || []).forEach(function (tag) {
       const span = document.createElement("span");

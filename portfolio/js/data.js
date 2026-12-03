@@ -90,7 +90,7 @@ const PORTFOLIO_DATA = {
       color: 0x9b6bd1,
       kicker: "PROJECTS",
       title: "Mechanical Design &amp; Fabrication",
-      meta: "Mechanical design, from CertainTeed and beyond",
+      meta: "Mechanical and biomedical builds, from CertainTeed and beyond",
       stats: [
         { value: 10.5, decimals: 1, suffix: "×", label: "Peak stress reduction, chopper frame" },
         { value: 8, label: "Fiberizer nozzles retrofitted per unit" },
@@ -124,6 +124,32 @@ const PORTFOLIO_DATA = {
           </div>
         </div>
         <div class="sub-project">
+          <p class="sub-project-label">Iontophoresis Drug-Delivery Patch <span class="wip-badge">WIP</span></p>
+          <p>A wearable patch prototype that uses a small, controlled electric current to push a
+          charged dye through a hydrogel "skin" model, the same principle (iontophoresis) some
+          real drug-delivery patches use to get medicine through the skin without a needle.
+          It's an educational build, not a medical device.</p>
+          <p>My teammate built the Arduino current-control circuit and I own the gel side:
+          formulating and casting the hydrogel skin model. The first batch set as a rounded blob
+          rather than a flat, even membrane, so dye penetration testing can't start yet. The
+          next cast needs to come out flat and uniform before we can measure how far the dye
+          travels at a given current and time.</p>
+          <div class="sub-gallery">
+            <div class="gallery-thumb" tabindex="0" role="button" data-src="images/iontophoresis-gel-scale.jpg" data-caption="First hydrogel cast, with electrode wells" aria-label="View larger: first hydrogel cast">
+              <img src="images/iontophoresis-gel-scale.jpg" alt="A clear oval hydrogel slab about 8 cm long beside a ruler, with a small well at each end" loading="lazy">
+              <span class="gallery-caption">First hydrogel cast</span>
+            </div>
+            <div class="gallery-thumb" tabindex="0" role="button" data-src="images/iontophoresis-gel-batch.jpg" data-caption="Hydrogel batch setting in molds" aria-label="View larger: hydrogel batch setting in molds">
+              <img src="images/iontophoresis-gel-batch.jpg" alt="Several plastic containers each holding a clear, rounded hydrogel cast" loading="lazy">
+              <span class="gallery-caption">Gel batch in molds</span>
+            </div>
+            <div class="gallery-thumb" tabindex="0" role="button" data-src="images/iontophoresis-circuit.jpg" data-caption="Arduino current-control circuit on the breadboard" aria-label="View larger: current-control circuit on breadboard">
+              <img src="images/iontophoresis-circuit.jpg" alt="A breadboard circuit with a potentiometer, transistors, resistors and jumper wires" loading="lazy">
+              <span class="gallery-caption">Current-control circuit</span>
+            </div>
+          </div>
+        </div>
+        <div class="sub-project">
           <p class="sub-project-label">Hed-1: A Robot Alarm Clock <span class="wip-badge">WIP</span></p>
           <p>My entry to Human Computer Lab's Mech Challenge: design a robot alarm clock with
           at least one degree of freedom, in 24 hours. Hed-1 is an owl (a nod to Hedwig) that
@@ -131,7 +157,7 @@ const PORTFOLIO_DATA = {
           for head pan. Still very much in progress — CAD, FEA, and GD&amp;T are underway.</p>
         </div>
       `,
-      tags: ["SolidWorks", "FEA", "Stress Analysis", "GD&T", "Fabrication", "Four-Bar Linkage"]
+      tags: ["SolidWorks", "FEA", "Stress Analysis", "GD&T", "Fabrication", "Four-Bar Linkage", "Biomedical", "Hydrogels", "Arduino"]
     }
   ]
 };

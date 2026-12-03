@@ -963,6 +963,15 @@ body.intro-playing #text-toggle {
 
 .panel-gallery:empty { display: none; margin: 0; }
 
+.sub-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 6px;
+}
+
+.sub-gallery .gallery-thumb { height: 120px; }
+
 .gallery-thumb {
   position: relative;
   flex: 1 1 30%;
